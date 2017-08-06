@@ -1,7 +1,7 @@
 ![SPAC: ICO and M&A execution process](https://image.prntscr.com/image/MiXRRj97Q6qgYNkVqB7orQ.png)
 * Foundation issues tokens
-* At least 85% of ICO proceeds are held in escrow to be used at a later date for the merger or acquisition
-* In addition to share ownership each token allows token holder to buy one more token in future at fixed price (warrant)
+* At least 85% of ICO proceeds are held in Escrow to be used at a later date for the merger or acquisition
+* In addition to share ownership each token allows token holder to buy one more token in future at fixed price (Warrant)
 * Founders must sign letter of intent for merger or acquisition within [6 - 12] months of the ICO to initiate funds release from escrow
 * Otherwise it will be forced to dissolve and return funds held in the escrow to token holders
 * If a letter of intent is signed within [6-12] months, funds will be allocated from escrow to Founders
