@@ -1,6 +1,6 @@
 # Summary
 
-SPAC contract describes ICO structure to fund and participate in value creation of Blockchain adoption in real economy.
+SPAC - funding approach to adopt Blockchain in real economy.
 
 ![SPAC Process Overview](https://image.prntscr.com/image/AO9y0MUTQ7uSIrPPQeISgQ.png)
 
