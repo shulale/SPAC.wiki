@@ -13,7 +13,7 @@ Proposed structure incentivizes the following outcomes:
 * To align founding team rewards and token buyers’ interests
 
 # How SPAC works
-![SPAC: ICO and M&A execution process](https://image.prntscr.com/image/6LYCF6W5Q-2fsGzFZIvYjQ.png)
+![SPAC: ICO and M&A execution process](https://image.prntscr.com/image/dz2t640fQSSws89ffXtpRw.png)
 * Foundation issues tokens
 * At least 85% of ICO proceeds are held in Escrow to be used at a later date for the merger or acquisition
 * In addition to share ownership each token allows token holder to buy one more token in future at fixed price (Warrant)
