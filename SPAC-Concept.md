@@ -2,7 +2,7 @@
 
 SPAC contract describes ICO structure to fund and participate in value creation of Blockchain adoption in real economy.
 
-![SPAC Process Overview](https://image.prntscr.com/image/J2pZCdHOT0aXRnAAkYYm8g.png)
+![SPAC Process Overview](https://image.prntscr.com/image/AO9y0MUTQ7uSIrPPQeISgQ.png)
 
 Concept is based on [investment funds](https://en.wikipedia.org/wiki/Special-purpose_acquisition_company) structuring that allows public investors to invest in private equity transactions executed by merging with or acquiring a company with the proceeds of fund’s initial public offering. Modifications to initial SPAC structures are proposed to account for cryptocurrency environment. 
 
