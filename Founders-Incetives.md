@@ -1,4 +1,4 @@
-* Founders team shall include experienced team composed with private equity, mergers and acquisitions and operating experience
+* Founders team shall include members with operating, private equity, mergers and acquisitions experience
 * **NO salaries, finder's fees or other cash compensation** are paid to Founders prior to the business combination
 * Founders do not participate in liquidating distribution if they fail to propose a successful business combination
 * Founders receive 20% of SPAC tokens if ICO is conducted, exclusive of the value of the warrants
