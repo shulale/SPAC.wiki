@@ -15,6 +15,7 @@ Proposed structure incentivizes the following outcomes:
 # How SPAC works
 ![SPAC: ICO and M&A execution process](https://image.prntscr.com/image/dz2t640fQSSws89ffXtpRw.png)
 * Foundation issues tokens
+* Token buyers bet on Founders’s ability to succeed in adoption of blockchain in the existing business (vs. typical ICO when founders usually need to develop technology and gain market dominant position to impact the industry) 
 * At least 95% of ICO proceeds are held in Escrow to be used at a later date for the merger or acquisition
 * In addition to share ownership each token allows token holder to buy one more token in future at fixed price (Warrant)
 * Founders must sign letter of intent for merger or acquisition within [6 - 12] months of the ICO to initiate funds release from escrow
@@ -39,29 +40,26 @@ Proposed structure incentivizes the following outcomes:
 * No management fees or cash compensation is paid to Founders
 > Investors in funds typically pay 2% annual management fees irrespective of the amount of capital actually invested by the PE fund. Over the life of the PE fund, this can amount to 14%. Additionally, 20% of the realized profits are paid as "management carry" to the PE fund to incentivize them to produce high returns.
 
-* Founders put their own funds at risk until an initial business combination is closed.
-> Founders buy up to 5% of ICO tokens. If a business combination is effected then the SPAC Management Team receives 20% of tokens as compensation (in addition to tokens bought at ICO). These tokens are locked up for [2-3 years] to ensure that Founders are focused on long-term value creation. Half these shares can be sold before the lock-up deadline if the token price rises by 25% over the initial price.
+* Founders can put their own funds at risk until an initial business combination is closed
+> Founders can buy up to 5% of ICO tokens. If a business combination is effected then the SPAC Management Team receives 20% of tokens as compensation (in addition to tokens bought at ICO). These tokens are locked up for [2-3 years] to ensure that Founders are focused on long-term value creation. Half of these shares can be sold before the lock-up deadline if the token price rises by 25% over the initial placement price.
 
 * Investors hold liquid tokens
-> They can sell their tokens if they are not interested in exposure to the acquired entity. Founders undergo scrutiny as part of the ICO process with disclosures around their career history and any criminal or civil legal issues. They are also subject to information disclosure obligations as per applicable Exchange regulations.
+> All ICO participants can sell their tokens if they are not interested in exposure to the acquired entity. Founders undergo scrutiny as part of the ICO process with disclosures around their career history and any criminal or civil legal issues. They are also subject to information disclosure obligations as per applicable Exchange regulations.
 
 * Transparency of team/investments
->  Composition of execution team who will execute operational supervision, M&A and exit strategy is transparent from the beginning.
+>  Composition of execution team who will execute operational supervision, M&A and exit strategy is transparent from the beginning. SPAC Founders will take seats on the board of directors of the acquired assets and continue to add value as advisors.
 
 * Foundation has growth capital in place
+> Foundation has significant resources to impact blockchain adoption in the industry via acquired assets. Long term goal of such acquisition is to increase assets value from blockchain adoption.
  
-* SPACs provide incentives for the management team to searches for best target to acquire. 
+* SPACs provide incentives for the management team to searches for best target to acquire
 
-* SPAC’s liquidity attracts more investors as they are offered in the open market.
-
-* SPAC Execution team members will take seats on the board of directors and continue to add value to the firm as advisors.
-
-* Token holders bet on management’s ability to succeed in adoption of blockchain in existing business (vs. typical ICO when founders usually need to develop technology and gain market dominant position to impact the industry) 
+* SPAC’s liquidity attracts more investors as they are offered in the open market
 
 **Disadvantages**
-* Other than the risks normally associated with ICOs, SPACs’ public shareholders' risks may include:
-* limited liquidity of their securities until the close of the initial business combination. After the SPAC has acquired an operating company, the liquidity of the equity shares is similar to other listed companies of similar size.
-* low visibility on future acquisition(s) at the time of the SPAC public offering.
-* dilution due to founder shares (18-20%)
-* potential for uncertainty associated with the SEC merger/acquisition proxy process
-* There is also potential for delay and expense attributable to the public shareholders' special rights and the costs of functioning as a registered public company.  
+
+Other than the risks normally associated with ICOs, SPACs’ public shareholders' risks may include:
+* Limited liquidity of their tokens until the close of the initial business combination. After Foundation has acquired an operating company, the liquidity of tokens is similar to other tokens of similar size
+* Low visibility on future acquisition(s) at the time of SPAC offering
+* Dilution due to founder shares up to 20%
+* Potential for uncertainty associated with regulation of merger/acquisition proxy process
