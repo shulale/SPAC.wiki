@@ -22,3 +22,13 @@ Proposed structure incentivizes the following outcomes:
 * If a letter of intent is signed within [6-12] months, funds will be allocated from escrow to Founders
 * Target of the acquisition must have fair market value equal to at least 80% of ICO's funds raised at the time of acquisition
 * Executed business combination require full disclosure of the target business, including complete audited financials, and terms of the proposed business combination
+
+# Founders incentives
+
+* Founders team shall include members with operating, private equity, mergers and acquisitions experience
+* **NO salaries, finder's fees or other cash compensation** are paid to Founders prior to the business combination
+* Founders do not participate in liquidating distribution if they fail to propose a successful business combination
+* Founders receive 20% of SPAC tokens if ICO is conducted, exclusive of the value of the warrants
+* Founders' tokens are held in escrow for 2–3 years 
+* Founders participate in ICO for for up to 5% of total funding
+* Founders are prohibited from business combination with any entity which is affiliated with an insider without token holders approval (Voting event)
