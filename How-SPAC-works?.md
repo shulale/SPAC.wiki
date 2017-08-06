@@ -10,7 +10,7 @@
 * If a letter of intent is signed within [6-12] months, funds will be allocated from escrow to Founders
 * Target of the acquisition must have fair market value equal to at least 80% of ICO's funds raised at the time of acquisition
 * Participation in SPAC grants Foundation the right to:
-** Purchase assets
-** Purchase stock of target not involving a merger with the company
-** Merger with a target
-** Executed business combination require full disclosure of the target business, including complete audited financials, and terms of the proposed business combination
+ * Purchase assets
+ * Purchase stock of target not involving a merger with the company
+ * Merger with a target
+ * Executed business combination require full disclosure of the target business, including complete audited financials, and terms of the proposed business combination
