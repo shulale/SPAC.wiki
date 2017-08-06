@@ -21,7 +21,7 @@
 
 * Token holders bet on management’s ability to succeed in adoption of blockchain in existing business (vs. typical ICO when founders usually need to develop technology and gain market dominant position to impact the industry) 
 
-** Disadvantages
+** Disadvantages**
 * Other than the risks normally associated with ICOs, SPACs’ public shareholders' risks may include:
 * limited liquidity of their securities until the close of the initial business combination. After the SPAC has acquired an operating company, the liquidity of the equity shares is similar to other listed companies of similar size.
 * low visibility on future acquisition(s) at the time of the SPAC public offering.
