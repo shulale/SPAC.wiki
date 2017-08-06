@@ -8,3 +8,4 @@ Proposed structure incentivizes the following outcomes:
 * To execute value added strategy by professional and reputable Founding team
 * To align founding team rewards and token buyers’ interests
 
+![SPAC Process Overview](https://image.prntscr.com/image/z2xQ1rcfTViwRDgMoPKGTw.png)
