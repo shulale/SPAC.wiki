@@ -17,7 +17,7 @@ Proposed structure incentivizes the following outcomes:
 * Foundation issues tokens
 * Token buyers bet on Founders’s ability to succeed in adoption of blockchain in the existing business (vs. typical ICO when founders usually need to develop technology and gain market dominant position to impact the industry) 
 * At least 95% of ICO proceeds are held in Escrow to be used at a later date for the merger or acquisition
-* In addition to share ownership each token allows token holder to buy one more token in future at fixed price (Warrant)
+* In addition to share ownership each token allows token holder to buy [one more] token in future at fixed price (out of the money Warrant)
 * Founders must sign letter of intent for merger or acquisition within [6 - 12] months of the ICO to initiate funds release from escrow
 * Otherwise it will be forced to dissolve and return funds held in the escrow to token holders
 * If a letter of intent is signed within [6-12] months, funds will be allocated from escrow to Founders
@@ -30,9 +30,10 @@ Proposed structure incentivizes the following outcomes:
 * **NO salaries, finder's fees or other cash compensation** are paid to Founders prior to the business combination
 * Founders do not participate in liquidating distribution if they fail to propose a successful business combination
 * Founders receive 20% of SPAC tokens if ICO is conducted, exclusive of the value of the warrants
-* Founders' tokens are held in escrow for 2–3 years 
+* Founders' tokens are held in escrow for [1–3 years]
 * Founders can participate in ICO for for up to 5% of total funding
-* Founders are prohibited from business combination with any entity which is affiliated with an insider without token holders approval (Voting event)
+* Founders are prohibited from business combination with any entity which is affiliated with an insider without token holders approval (forced by Voting event)
+* Founders don't participate in liquidation proceeds in case Foundation is dissolved
 
 # SPAC pros & cons
 
