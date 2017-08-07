@@ -17,6 +17,7 @@ Proposed structure incentivizes the following outcomes:
 * Foundation issues tokens
 * Token buyers bet on Founders’s ability to succeed in adoption of blockchain in the existing business (vs. typical ICO when founders usually need to develop technology and gain market dominant position to impact the industry) 
 * At least 95% of ICO proceeds are held in Escrow to be used at a later date for the merger or acquisition
+* Up to 5% is allocated for Administrative expenses for office, lawyers, due diligence, etc.  
 * In addition to share ownership each token allows token holder to buy [one more] token in future at fixed price (out of the money Warrant)
 * Founders must sign letter of intent for merger or acquisition within [6 - 12] months of the ICO to initiate funds release from escrow
 * Otherwise it will be forced to dissolve and return funds held in the escrow to token holders
