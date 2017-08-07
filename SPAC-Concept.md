@@ -32,7 +32,7 @@ Proposed structure incentivizes the following outcomes:
 * Founders do not participate in liquidating distribution if they fail to propose a successful business combination
 * Founders receive 20% of SPAC tokens if ICO is conducted, exclusive of the value of the warrants
 * Founders' tokens are held in escrow for [1–3 years]
-* Founders can participate in ICO for for up to 5% of total funding
+* Founders can participate in ICO for up to 5% of total funding [and such investment won't be returned in case of Foundation liquidation] 
 * Founders are prohibited from business combination with any entity which is affiliated with an insider without token holders approval (forced by Voting event)
 * Founders don't participate in liquidation proceeds in case Foundation is dissolved
 
